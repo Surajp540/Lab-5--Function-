@@ -1,0 +1,60 @@
+#Lab-5( Function )
+#1.Declare a div() function with two parameters. Then call the function and pass two
+#numbers and display their division.
+def div(a, b):
+    result = a / b
+    print("Division:", result)
+
+div(10, 2)
+
+=>Division: 5.0
+
+#2.Declare a square() function with one parameter.Then call the function and pass one
+#number and display the square of that number.
+def square(n):
+    result = n ** 2
+    print("Square:", result)
+
+square(5)
+
+=>Square: 25
+
+#3.Using max() and min() functions display the maximum and minimum of 5 random numbers.
+import random
+
+numbers = [random.randint(1, 100) for _ in range(5)]
+print("Numbers:", numbers)
+print("Maximum:", max(numbers))
+print("Minimum:", min(numbers))
+
+=>Numbers: [62, 47, 41, 89, 29]
+Maximum: 89
+Minimum: 29
+
+#4.Accept a name from the user and display that in lower case using lower() function
+name = input("Enter your name: ")
+print("Lowercase:", name.lower())
+
+=>Enter your name: SURAJ PAWAR
+Lowercase: suraj pawar
+
+#5.Write a lambda function that takes one argument and returns 'Positive' if the number is
+# greater than 0, 'Negative' if it's less than 0, and 'Zero' 
+# if it's 0. Test it with different numbers.
+check_number = lambda x: (
+    "Positive" if x > 0 else
+    "Negative" if x < 0 else
+    "Zero"
+)
+
+number = int(input("Enter a number: "))
+print("The number is:", check_number(number))
+
+Enter a number: 5
+The number is: Positive
+
+
+
+
+
+
